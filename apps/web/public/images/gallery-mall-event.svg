@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#0F1419"/>
+  <!-- Stage spotlight beams -->
+  <polygon points="300,0 520,0 740,750 180,750" fill="#FF4D1C" fill-opacity="0.08"/>
+  <polygon points="680,0 900,0 1020,750 460,750" fill="#155DFC" fill-opacity="0.1"/>
+  <!-- Perspective floor grid -->
+  <g stroke="#293442" stroke-width="1.5">
+    <line x1="0" y1="470" x2="1200" y2="470"/>
+    <line x1="0" y1="530" x2="1200" y2="530"/>
+    <line x1="0" y1="605" x2="1200" y2="605"/>
+    <line x1="0" y1="695" x2="1200" y2="695"/>
+    <line x1="600" y1="360" x2="-120" y2="750"/>
+    <line x1="600" y1="360" x2="260" y2="750"/>
+    <line x1="600" y1="360" x2="600" y2="750"/>
+    <line x1="600" y1="360" x2="940" y2="750"/>
+    <line x1="600" y1="360" x2="1320" y2="750"/>
+  </g>
+  <!-- Main Stage Backdrop Arch -->
+  <rect x="220" y="130" width="760" height="270" rx="18" fill="#161D25" stroke="#FF4D1C" stroke-width="4"/>
+  <rect x="260" y="165" width="680" height="190" rx="10" fill="#0B1117" stroke="#334155" stroke-width="2"/>
+  <text x="600" y="252" text-anchor="middle" font-family="sans-serif" font-size="60" font-weight="900" fill="#FFFFFF" letter-spacing="6">ROBOONE CUP</text>
+  <text x="600" y="308" text-anchor="middle" font-family="monospace" font-size="22" fill="#FF4D1C" letter-spacing="5">29 – 30 JANUARI 2027 • MALL CIJANTUNG</text>
+  <!-- Arena Tables in Foreground -->
+  <g>
+    <rect x="140" y="490" width="260" height="90" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+    <circle cx="270" cy="535" r="28" fill="#0F1419" stroke="#FFFFFF" stroke-width="4"/>
+    <rect x="470" y="510" width="260" height="110" rx="10" fill="#1E293B" stroke="#FF4D1C" stroke-width="3"/>
+    <rect x="505" y="535" width="190" height="60" rx="8" fill="#0B1117" stroke="#22C55E" stroke-width="2"/>
+    <rect x="800" y="490" width="260" height="90" rx="10" fill="#1E293B" stroke="#64748B" stroke-width="2"/>
+    <path d="M835 535 Q930 495 1025 535" stroke="#155DFC" stroke-width="5" fill="none"/>
+  </g>
+  <!-- Trophy silhouette badge -->
+  <circle cx="600" cy="442" r="26" fill="#FF4D1C"/>
+  <path d="M589 432 H611 V444 C611 450 606 454 600 454 C594 454 589 450 589 444 Z" fill="#FFFFFF"/>
+  <g font-family="monospace" font-size="14" fill="#94A3B8" letter-spacing="2">
+    <text x="64" y="68">VENUE // MALL CIJANTUNG, JAKARTA TIMUR</text>
+    <text x="900" y="68" fill="#22C55E">STATUS: OPEN</text>
+  </g>
+</svg>

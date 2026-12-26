@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4F5F0"/>
+  <!-- Grid paper dots -->
+  <pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="14" cy="14" r="1.5" fill="#CBD5E1"/>
+  </pattern>
+  <rect width="800" height="600" fill="url(#d)"/>
+  <!-- Curved Line Follower Track -->
+  <path d="M-20 430 C 160 430, 150 160, 390 160 C 610 160, 560 440, 820 440" stroke="#0F1419" stroke-width="28" stroke-linecap="round"/>
+  <path d="M-20 430 C 160 430, 150 160, 390 160 C 610 160, 560 440, 820 440" stroke="#FF4D1C" stroke-width="3" stroke-dasharray="14 14" opacity="0.6"/>
+  <!-- Line Follower Robot on the curve -->
+  <g transform="translate(390, 165) rotate(6)">
+    <!-- Sensor Array Bar -->
+    <rect x="46" y="-58" width="26" height="116" rx="6" fill="#155DFC"/>
+    <g fill="#22C55E">
+      <circle cx="59" cy="-42" r="4"/><circle cx="59" cy="-25" r="4"/><circle cx="59" cy="-8" r="4"/>
+      <circle cx="59" cy="8" r="4"/><circle cx="59" cy="25" r="4"/><circle cx="59" cy="42" r="4"/>
+    </g>
+    <!-- Body -->
+    <path d="M-60 -42 L48 -28 L48 28 L-60 42 Z" fill="#0F1419" stroke="#FF4D1C" stroke-width="3"/>
+    <rect x="-36" y="-18" width="44" height="36" rx="4" fill="#1E293B"/>
+    <circle cx="-14" cy="0" r="8" fill="#FF4D1C"/>
+    <!-- Wheels -->
+    <rect x="-52" y="-58" width="38" height="18" rx="4" fill="#334155"/>
+    <rect x="-52" y="40" width="38" height="18" rx="4" fill="#334155"/>
+  </g>
+  <!-- Calibration UI callout -->
+  <rect x="490" y="255" width="235" height="96" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <g font-family="monospace" font-size="12" fill="#0F1419">
+    <text x="510" y="285" font-weight="bold">PID CONTROLLER</text>
+    <text x="510" y="308" fill="#155DFC">Kp: 0.42   Kd: 1.18</text>
+    <rect x="510" y="320" width="160" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="510" y="320" width="128" height="8" rx="4" fill="#FF4D1C"/>
+  </g>
+  <g font-family="monospace" font-size="14" fill="#334155" letter-spacing="2">
+    <text x="48" y="54">WORKSHOP // LINE FOLLOWER</text>
+    <text x="515" y="560" fill="#155DFC">SENSOR ARRAY 8-CH</text>
+  </g>
+</svg>

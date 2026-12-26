@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFF7F2"/>
+  <!-- Soft geometric accents -->
+  <circle cx="680" cy="110" r="140" fill="#FF4D1C" fill-opacity="0.1"/>
+  <circle cx="110" cy="510" r="120" fill="#155DFC" fill-opacity="0.09"/>
+  <!-- Walking Robot Kit Diagram -->
+  <g transform="translate(400, 315)">
+    <!-- Legs -->
+    <g stroke="#0F1419" stroke-width="18" stroke-linecap="round">
+      <line x1="-110" y1="-20" x2="-190" y2="-90"/>
+      <line x1="110" y1="-20" x2="190" y2="-90"/>
+      <line x1="-110" y1="30" x2="-200" y2="95"/>
+      <line x1="110" y1="30" x2="200" y2="95"/>
+    </g>
+    <g fill="#FF4D1C">
+      <circle cx="-110" cy="-20" r="16"/><circle cx="110" cy="-20" r="16"/>
+      <circle cx="-110" cy="30" r="16"/><circle cx="110" cy="30" r="16"/>
+    </g>
+    <!-- Cute Quadruped Head/Body -->
+    <rect x="-120" y="-95" width="240" height="175" rx="34" fill="#FFFFFF" stroke="#0F1419" stroke-width="8"/>
+    <rect x="-88" y="-58" width="176" height="90" rx="18" fill="#0F1419"/>
+    <!-- LED eyes -->
+    <circle cx="-38" cy="-14" r="18" fill="#22C55E"/>
+    <circle cx="38" cy="-14" r="18" fill="#22C55E"/>
+    <rect x="-24" y="14" width="48" height="8" rx="4" fill="#FF4D1C"/>
+    <!-- Antenna -->
+    <line x1="0" y1="-95" x2="0" y2="-138" stroke="#0F1419" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="0" cy="-148" r="14" fill="#155DFC"/>
+  </g>
+  <!-- Floating Code Blocks -->
+  <g transform="translate(88, 120)">
+    <rect width="160" height="44" rx="10" fill="#155DFC"/>
+    <text x="20" y="28" font-family="monospace" font-size="14" fill="#FFFFFF" font-weight="bold">walk_forward()</text>
+  </g>
+  <g transform="translate(545, 445)">
+    <rect width="170" height="44" rx="10" fill="#FF4D1C"/>
+    <text x="22" y="28" font-family="monospace" font-size="14" fill="#FFFFFF" font-weight="bold">sensor.check()</text>
+  </g>
+  <g font-family="monospace" font-size="14" fill="#475569" letter-spacing="2">
+    <text x="48" y="54">EKSKUL // SD/MI KELAS 4–6</text>
+    <text x="48" y="560" fill="#FF4D1C">CODING &amp; ROBOT WALKER</text>
+  </g>
+</svg>

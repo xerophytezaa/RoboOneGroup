@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-space-grotesk: "Space Grotesk", system-ui, sans-serif;
+  --font-jetbrains-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+
+  --color-canvas: #F3F4F6;
+  --color-surface: #FFFFFF;
+  --color-carbon: #0F1419;
+  --color-carbon-soft: #161D25;
+  --color-signal: #FF4D1C;
+  --color-blueprint: #155DFC;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-carbon);
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EAECE6"/>
+  <!-- Dohyo Sumo Ring -->
+  <circle cx="400" cy="300" r="228" fill="#14191F"/>
+  <circle cx="400" cy="300" r="210" fill="none" stroke="#FFFFFF" stroke-width="14"/>
+  <!-- Shikiri starting lines -->
+  <rect x="322" y="250" width="12" height="100" fill="#FF4D1C"/>
+  <rect x="466" y="250" width="12" height="100" fill="#FF4D1C"/>
+  <!-- Sumo Bot 1 -->
+  <g transform="translate(260, 300)">
+    <rect x="-56" y="-66" width="112" height="132" rx="12" fill="#222B36" stroke="#FFFFFF" stroke-width="3"/>
+    <polygon points="56,-72 78,-58 78,58 56,72" fill="#FF4D1C"/>
+    <circle cx="10" cy="-28" r="7" fill="#22C55E"/>
+    <circle cx="10" cy="28" r="7" fill="#22C55E"/>
+    <rect x="-32" y="-34" width="32" height="68" rx="6" fill="#0F1419"/>
+  </g>
+  <!-- Sumo Bot 2 / Soccer Ball -->
+  <g transform="translate(540, 300)">
+    <rect x="-56" y="-66" width="112" height="132" rx="12" fill="#155DFC" stroke="#FFFFFF" stroke-width="3"/>
+    <polygon points="-56,-72 -78,-58 -78,58 -56,72" fill="#F8FAFC"/>
+    <rect x="-12" y="-34" width="38" height="68" rx="6" fill="#0B1117"/>
+    <circle cx="8" cy="0" r="10" fill="#FF4D1C"/>
+  </g>
+  <!-- Force arrows -->
+  <path d="M352 215 H448" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 6" opacity="0.5"/>
+  <g font-family="monospace" font-size="14" fill="#334155" letter-spacing="2">
+    <text x="48" y="54">SPEC // SUMO 500GR &amp; 1KG</text>
+    <text x="540" y="560" fill="#FF4D1C">SOCCER RING</text>
+  </g>
+</svg>
